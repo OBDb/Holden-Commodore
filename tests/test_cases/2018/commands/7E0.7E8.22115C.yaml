@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22115C
+test_cases:
+- expected_values:
+    COMMODORE_EOP_2: -1.2
+  response: 7E80462115C22
+- expected_values:
+    COMMODORE_EOP_2: 88.8
+  response: 7E80462115CB8

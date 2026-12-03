@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221203
+test_cases:
+- expected_values:
+    COMMODORE_MIS_HIST_3: 0
+  response: '7E8056212030000'
+- expected_values:
+    COMMODORE_MIS_HIST_3: 1
+  response: '7E8056212030001'
+- expected_values:
+    COMMODORE_MIS_HIST_3: 2
+  response: '7E8056212030002'

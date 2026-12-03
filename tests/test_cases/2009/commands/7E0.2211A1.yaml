@@ -1,0 +1,11 @@
+command_id: 7E0.2211A1
+test_cases:
+- expected_values:
+    COMMODORE_RUNTM: 28
+  response: 7E8056211A1001C
+- expected_values:
+    COMMODORE_RUNTM: 246
+  response: 7E8056211A100F6
+- expected_values:
+    COMMODORE_RUNTM: 256
+  response: 7E8056211A10100

@@ -1,0 +1,5 @@
+command_id: 241.641.225007
+test_cases:
+- expected_values:
+    COMMODORE_TP_RR_BCM: 0
+  response: '641056250070000'

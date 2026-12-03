@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    COMMODORE_AXLE_TQ_DRIVER_REQ: -361
+  response: 7E805622434569D
+- expected_values:
+    COMMODORE_AXLE_TQ_DRIVER_REQ: -7
+  response: 7E80562243457FF
+- expected_values:
+    COMMODORE_AXLE_TQ_DRIVER_REQ: -6
+  response: '7E8056224345800'
+- expected_values:
+    COMMODORE_AXLE_TQ_DRIVER_REQ: 2061
+  response: '7E8056224346013'

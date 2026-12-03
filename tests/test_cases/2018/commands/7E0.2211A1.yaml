@@ -4,11 +4,8 @@ test_cases:
     COMMODORE_RUNTM: 0
   response: 7E8056211A10000
 - expected_values:
-    COMMODORE_RUNTM: 11
-  response: 7E8056211A1000B
+    COMMODORE_RUNTM: 255
+  response: 7E8056211A100FF
 - expected_values:
-    COMMODORE_RUNTM: 49
-  response: 7E8056211A10031
-- expected_values:
-    COMMODORE_RUNTM: 61
-  response: 7E8056211A1003D
+    COMMODORE_RUNTM: 3864
+  response: 7E8056211A10F18

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22002F|fc=1
+test_cases:
+- expected_values:
+    COMMODORE_FLI: 5.4902
+  response: 7E80462002F0E
+- expected_values:
+    COMMODORE_FLI: 97.64706
+  response: 7E80462002FF9
