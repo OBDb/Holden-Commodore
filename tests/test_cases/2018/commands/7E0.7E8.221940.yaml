@@ -1,11 +1,8 @@
 command_id: 7E0.7E8.221940
 test_cases:
 - expected_values:
-    COMMODORE_ATF_T_VAR_1: 25
-  response: '7E80462194041'
+    COMMODORE_ATF_T_VAR_1: 17
+  response: '7E80462194039'
 - expected_values:
-    COMMODORE_ATF_T_VAR_1: 47
-  response: '7E80462194057'
-- expected_values:
-    COMMODORE_ATF_T_VAR_1: 48
-  response: '7E80462194058'
+    COMMODORE_ATF_T_VAR_1: 69
+  response: 7E8046219406D

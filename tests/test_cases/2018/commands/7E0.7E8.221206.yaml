@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COMMODORE_MIS_CNT_1: 0
   response: '7E80462120600'
+- expected_values:
+    COMMODORE_MIS_CNT_1: 2
+  response: '7E80462120602'

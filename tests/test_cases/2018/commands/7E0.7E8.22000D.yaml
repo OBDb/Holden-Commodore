@@ -4,8 +4,8 @@ test_cases:
     COMMODORE_VSS: 0
   response: 7E80462000D00
 - expected_values:
-    COMMODORE_VSS: 8
-  response: 7E80462000D08
+    COMMODORE_VSS: 101
+  response: 7E80462000D65
 - expected_values:
-    COMMODORE_VSS: 24
-  response: 7E80462000D18
+    COMMODORE_VSS: null
+  response: 7E80462000DFF
