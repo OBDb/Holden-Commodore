@@ -4,5 +4,5 @@ test_cases:
     COMMODORE_INJ_DUTY_BANK_2: 0
   response: 7E8056212C40000
 - expected_values:
-    COMMODORE_INJ_DUTY_BANK_2: 2.28
-  response: 7E8056212C40098
+    COMMODORE_INJ_DUTY_BANK_2: 2.295
+  response: 7E8056212C40099

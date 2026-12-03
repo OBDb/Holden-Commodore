@@ -4,5 +4,5 @@ test_cases:
     COMMODORE_EOP_ABS: 88
   response: '7E80462234416'
 - expected_values:
-    COMMODORE_EOP_ABS: 800
-  response: 7E804622344C8
+    COMMODORE_EOP_ABS: 856
+  response: 7E804622344D6

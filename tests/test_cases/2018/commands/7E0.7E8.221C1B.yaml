@@ -4,5 +4,5 @@ test_cases:
     COMMODORE_EOP_CALC: 0
   response: 7E804621C1B00
 - expected_values:
-    COMMODORE_EOP_CALC: 604
-  response: 7E804621C1B97
+    COMMODORE_EOP_CALC: 748
+  response: 7E804621C1BBB
