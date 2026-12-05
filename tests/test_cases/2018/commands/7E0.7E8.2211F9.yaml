@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COMMODORE_MIS_HIST_6: 0
   response: 7E8056211F90000
+- expected_values:
+    COMMODORE_MIS_HIST_6: 1
+  response: 7E8056211F90001
