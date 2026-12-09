@@ -6,8 +6,8 @@ test_cases:
     221940
     7EA0462194057
 - expected_values:
-    COMMODORE_ATF_T: 18
-  response: 7EA046219403A
+    COMMODORE_ATF_T: 14
+  response: 7EA0462194036
 - expected_values:
     COMMODORE_ATF_T: 69
   response: 7EA046219406D
