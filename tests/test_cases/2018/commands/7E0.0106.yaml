@@ -6,3 +6,8 @@ test_cases:
 - expected_values:
     SHRTFT1: 8.59375
   response: 7E80341068B
+- expected_values:
+    SHRTFT1: -1.5625
+  response: |-
+    7E8100841067E00BFFF
+    7E821B993AAAAAAAAAA
