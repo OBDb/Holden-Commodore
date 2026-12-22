@@ -10,6 +10,9 @@ test_cases:
     COMMODORE_CURRENT_GEAR: 1
   response: 7EA04621B3004
 - expected_values:
+    COMMODORE_CURRENT_GEAR: 3
+  response: 7EA04621B3006
+- expected_values:
     COMMODORE_CURRENT_GEAR: 4
   response: 7EA04621B3007
 - expected_values:
